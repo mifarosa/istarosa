@@ -38,7 +38,9 @@ def test_plan_api_returns_routes_with_paths():
 def test_plan_api_rejects_bad_input_and_path_traversal():
     srv, base = _serve()
     try:
-        for bad in ("/api/plan?from=x&to=y", "/..%2fengine/server.py", "/nope.js"):
+        for bad in ("/api/plan?from=x&to=y", "/..%2fengine/server.py", "/nope.js",
+                    "/api/plan?from=nan,29&to=41,28.98", "/api/plan?from=41,inf&to=41,28.98",
+                    "/api/plan?from=95,29&to=41,28.98", "/api/plan?from=41,29,1&to=41,28.98"):
             try:
                 urllib.request.urlopen(base + bad)
                 raise AssertionError("expected an HTTP error")

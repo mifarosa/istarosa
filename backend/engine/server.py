@@ -11,6 +11,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import math
 import mimetypes
 import time
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
@@ -22,6 +23,20 @@ from .itinerary import itinerary_to_dict
 from .router import plan
 
 WEB_ROOT = Path(__file__).resolve().parent.parent / "web"
+
+
+def parse_point(text: str) -> tuple[float, float]:
+    """'lat,lon' -> (lat, lon); ValueError for anything that is not a real coordinate.
+
+    float() accepts "nan" and "inf", which crashed the router deep inside plan().
+    """
+    parts = text.split(",")
+    if len(parts) != 2:
+        raise ValueError(text)
+    lat, lon = (float(x) for x in parts)
+    if not (math.isfinite(lat) and math.isfinite(lon) and -90 <= lat <= 90 and -180 <= lon <= 180):
+        raise ValueError(text)
+    return lat, lon
 NON_DRAWN_MODES = {"bus"}   # too many lines to draw; they still take part in routing
 
 
@@ -79,11 +94,9 @@ def make_handler(g, demo: bool = False):
             if url.path == "/api/plan":
                 q = parse_qs(url.query)
                 try:
-                    o = tuple(float(x) for x in q["from"][0].split(","))
-                    d = tuple(float(x) for x in q["to"][0].split(","))
+                    o = parse_point(q["from"][0])
+                    d = parse_point(q["to"][0])
                     at = parse_time(q.get("at", [time.strftime("%H:%M")])[0])
-                    if len(o) != 2 or len(d) != 2:
-                        raise ValueError
                 except (KeyError, ValueError):
                     return self._json({"error": "from, to (lat,lon) ve at (HH:MM) gerekli"}, 400)
                 t0 = time.time()
