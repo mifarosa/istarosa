@@ -35,6 +35,11 @@ def find_pier(name: str) -> tuple[str, tuple[str, float, float]] | None:
     return None
 
 
+def _ferry_name(a: str, b: str, operator: str) -> str:
+    short = lambda n: n.replace(" İskelesi", "")
+    return f"{short(a)}–{short(b)}" + (f" ({operator.title()})" if operator else "")
+
+
 def ferry_specs(services: Iterable) -> tuple[list[StopSpec], list[FerrySpec], list[str]]:
     """services: objects like adapters.ferry.FerryService. Returns (pier stops, ferry specs, skipped)."""
     stops: dict[str, StopSpec] = {}
@@ -48,7 +53,7 @@ def ferry_specs(services: Iterable) -> tuple[list[StopSpec], list[FerrySpec], li
         for key, (name, lat, lon) in (a, b):
             stops.setdefault(f"pier:{key}", StopSpec(f"pier:{key}", name, lat, lon))
         specs.append(FerrySpec(
-            id=f"{s.route_id}:{a[0]}>{b[0]}", name=f"{s.route_id} ({s.operator})",
+            id=f"{s.route_id}:{a[0]}>{b[0]}", name=_ferry_name(a[1][0], b[1][0], s.operator),
             from_stop=f"pier:{a[0]}", to_stop=f"pier:{b[0]}", journey_secs=s.journey_secs,
             timetable=s, operator=s.operator))
     return list(stops.values()), specs, skipped

@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>istarosa · İstanbul rota denemesi</title>
+<link rel="stylesheet" href="/vendor/leaflet/leaflet.css">
+<style>
+  :root { --ink:#1b2430; --muted:#6b7684; --line:#e3e7ec; --bg:#f6f7f9; --accent:#0b6bcb; }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; margin: 0; font: 14px/1.4 system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--ink); }
+  #app { display: grid; grid-template-columns: 380px 1fr; height: 100%; }
+  #panel { overflow-y: auto; background: var(--bg); border-right: 1px solid var(--line); padding: 14px; }
+  #map { height: 100%; }
+  h1 { font-size: 16px; margin: 0 0 2px; }
+  .sub { color: var(--muted); font-size: 12px; margin-bottom: 12px; }
+  .row { display: flex; gap: 8px; align-items: center; margin-bottom: 8px; }
+  .pt { flex: 1; background: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; min-height: 38px; }
+  .pt small { display:block; color: var(--muted); font-size: 11px; }
+  .pt.active { border-color: var(--accent); box-shadow: 0 0 0 2px #0b6bcb22; }
+  .dot { width: 22px; height: 22px; border-radius: 50%; color: #fff; font-weight: 700; font-size: 12px; display:flex; align-items:center; justify-content:center; flex: none; }
+  .dot.a { background:#1a8f3c } .dot.b { background:#d12c2c }
+  button, input[type=time] { font: inherit; border: 1px solid var(--line); border-radius: 8px; padding: 7px 10px; background:#fff; color: var(--ink); }
+  button { cursor: pointer } button:hover { border-color: var(--accent); }
+  .hint { color: var(--muted); font-size: 12px; margin: 10px 0; }
+  .card { background:#fff; border:1px solid var(--line); border-radius: 10px; padding: 10px 12px; margin-bottom: 10px; cursor: pointer; }
+  .card.sel { border-color: var(--accent); box-shadow: 0 0 0 2px #0b6bcb22; }
+  .card .top { display:flex; justify-content: space-between; align-items: baseline; }
+  .mins { font-size: 20px; font-weight: 700 }
+  .meta { color: var(--muted); font-size: 12px }
+  .tags { margin: 4px 0 6px; display:flex; gap:4px; flex-wrap: wrap }
+  .tag { font-size: 11px; background:#e8f1fb; color:#0b5cad; border-radius: 99px; padding: 1px 8px; }
+  .bar { display:flex; gap: 2px; margin: 6px 0 8px; height: 22px; }
+  .seg { border-radius: 4px; color:#fff; font-size: 11px; font-weight: 600; display:flex; align-items:center; justify-content:center; min-width: 18px; overflow:hidden; white-space:nowrap; padding: 0 4px; }
+  .seg.walk { background:#c9d0d8; color:#44505e }
+  ol.legs { margin: 0; padding: 0; list-style: none; font-size: 13px }
+  ol.legs li { padding: 3px 0 3px 10px; border-left: 3px solid var(--c, #ccc); margin-bottom: 4px }
+  .err { color:#b42318; background:#fdeceb; border-radius: 8px; padding: 8px 10px; }
+  .legend { display:flex; flex-wrap: wrap; gap: 4px 12px; margin-top: 14px; font-size: 12px; color: var(--muted) }
+  .legend i { display:inline-block; width: 18px; height: 4px; border-radius: 2px; margin-right: 5px; vertical-align: middle }
+  .warn { font-size: 11.5px; color: #8a5a00; background: #fff6e0; border-radius: 8px; padding: 6px 9px; margin-top: 12px }
+  @media (max-width: 760px) {
+    #app { grid-template-columns: 1fr; grid-template-rows: 55% 45%; }
+    #map { order: -1 } #panel { border-right: 0; border-top: 1px solid var(--line) }
+  }
+</style>
+</head>
+<body>
+<div id="app">
+  <div id="panel">
+    <h1>istarosa · rota denemesi</h1>
+    <div class="sub">Haritaya tıkla: önce başlangıç, sonra varış.</div>
+
+    <div class="row"><span class="dot a">A</span><div class="pt" id="ptA"><small>Başlangıç</small><span id="txtA">Haritadan seç…</span></div></div>
+    <div class="row"><span class="dot b">B</span><div class="pt" id="ptB"><small>Varış</small><span id="txtB">Haritadan seç…</span></div></div>
+    <div class="row">
+      <label>Kalkış <input type="time" id="at"></label>
+      <button id="now" title="Şimdiki saat">Şimdi</button>
+      <button id="swap" title="A ve B yer değiştir">⇅ Ters çevir</button>
+      <button id="clear">Temizle</button>
+    </div>
+    <div class="row" id="presets"></div>
+
+    <div id="out"><div class="hint">Henüz rota yok.</div></div>
+
+    <div class="legend" id="legend"></div>
+    <div class="warn" id="warn"></div>
+  </div>
+  <div id="map"></div>
+</div>
+
+<script src="/vendor/leaflet/leaflet.js"></script>
+<script>
+const COLORS = { walk:"#7b8794", metro:"#c8102e", marmaray:"#9b2d8f", tram:"#e07b00", funicular:"#6a7a1f", metrobus:"#d4a000", bus:"#1565c0", ferry:"#0a8fb5" };
+const MODE_TR = { metro:"Metro", marmaray:"Marmaray", tram:"Tramvay", funicular:"Füniküler", metrobus:"Metrobüs", bus:"Otobüs", ferry:"Vapur" };
+const PRESETS = [
+  ["Kadıköy → Taksim", [40.9917, 29.0217], [41.0370, 28.9850]],
+  ["Üsküdar → Eminönü", [41.0253, 29.0147], [41.0173, 28.9718]],
+  ["Büyükada → Yenikapı", [40.8748, 29.1295], [41.0044, 28.9515]],
+];
+
+const map = L.map("map", { zoomControl: true }).setView([41.015, 29.0], 12);
+L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+  maxZoom: 19, attribution: "© OpenStreetMap contributors",
+}).addTo(map);
+
+const netLayer = L.layerGroup().addTo(map);
+const routeLayer = L.layerGroup().addTo(map);
+let pts = { A: null, B: null }, markers = { A: null, B: null }, routes = [], selected = 0;
+
+const $ = (id) => document.getElementById(id);
+const fmtPt = (p) => p ? `${p[0].toFixed(4)}, ${p[1].toFixed(4)}` : "Haritadan seç…";
+
+function setNow() {
+  const d = new Date();
+  $("at").value = String(d.getHours()).padStart(2, "0") + ":" + String(d.getMinutes()).padStart(2, "0");
+}
+setNow();
+
+function icon(letter, color) {
+  return L.divIcon({ className: "", iconSize: [26, 26], iconAnchor: [13, 13],
+    html: `<div style="width:26px;height:26px;border-radius:50%;background:${color};color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center;border:2px solid #fff;box-shadow:0 1px 4px #0006">${letter}</div>` });
+}
+
+function setPoint(which, latlng, fit) {
+  pts[which] = [latlng.lat ?? latlng[0], latlng.lng ?? latlng[1]];
+  if (markers[which]) markers[which].setLatLng(pts[which]);
+  else {
+    markers[which] = L.marker(pts[which], { draggable: true, icon: icon(which, which === "A" ? "#1a8f3c" : "#d12c2c") }).addTo(map);
+    markers[which].on("dragend", (e) => { pts[which] = [e.target.getLatLng().lat, e.target.getLatLng().lng]; refresh(); });
+  }
+  refresh(fit);
+}
+
+function refresh(fit) {
+  $("txtA").textContent = fmtPt(pts.A); $("txtB").textContent = fmtPt(pts.B);
+  $("ptA").classList.toggle("active", !pts.A); $("ptB").classList.toggle("active", !!pts.A && !pts.B);
+  if (pts.A && pts.B) query(fit);
+}
+
+map.on("click", (e) => {
+  if (!pts.A) setPoint("A", e.latlng);
+  else if (!pts.B) setPoint("B", e.latlng);
+  else { clearAll(); setPoint("A", e.latlng); }
+});
+
+function clearAll() {
+  for (const k of ["A", "B"]) { if (markers[k]) map.removeLayer(markers[k]); markers[k] = null; pts[k] = null; }
+  routeLayer.clearLayers(); routes = [];
+  $("out").innerHTML = '<div class="hint">Henüz rota yok.</div>';
+  refresh();
+}
+$("clear").onclick = clearAll;
+$("now").onclick = () => { setNow(); refresh(); };
+$("at").onchange = () => refresh();
+$("swap").onclick = () => {
+  if (!pts.A || !pts.B) return;
+  const a = pts.A, b = pts.B;
+  setPoint("A", b); setPoint("B", a);
+};
+
+for (const [label, a, b] of PRESETS) {
+  const btn = document.createElement("button"); btn.textContent = label; btn.style.fontSize = "12px";
+  btn.onclick = () => { clearAll(); setPoint("A", a); setPoint("B", b, true); };
+  $("presets").appendChild(btn);
+}
+
+async function query(fit) {
+  const q = new URLSearchParams({ from: pts.A.join(","), to: pts.B.join(","), at: $("at").value || "08:00" });
+  $("out").innerHTML = '<div class="hint">Hesaplanıyor…</div>';
+  try {
+    const r = await fetch("/api/plan?" + q);
+    const data = await r.json();
+    if (!r.ok) throw new Error(data.error || r.status);
+    routes = data.routes; selected = 0; render(fit);
+    if (data.compute_ms !== undefined) console.log("compute", data.compute_ms, "ms");
+  } catch (err) {
+    $("out").innerHTML = `<div class="err">Hata: ${err.message}</div>`;
+  }
+}
+
+function legColor(l) { return l.kind === "walk" ? COLORS.walk : (COLORS[l.mode] || "#444"); }
+
+function drawRoute() {
+  routeLayer.clearLayers();
+  routes.forEach((r, i) => { if (i !== selected) drawOne(r, false); });
+  if (routes[selected]) drawOne(routes[selected], true);
+}
+
+function drawOne(r, strong) {
+  const group = [];
+  for (const l of r.legs) {
+    if (l.path.length < 2) continue;
+    const opts = l.kind === "walk"
+      ? { color: strong ? COLORS.walk : "#aab2bb", weight: strong ? 4 : 3, dashArray: "2 8", lineCap: "round", opacity: strong ? 1 : .6 }
+      : { color: strong ? legColor(l) : "#9aa4b0", weight: strong ? 7 : 4, opacity: strong ? .95 : .55 };
+    const pl = L.polyline(l.path, opts).addTo(routeLayer);
+    if (strong && l.kind === "ride") pl.bindTooltip(`${l.mode_tr} ${l.line} · ${l.depart} → ${l.arrive}`, { sticky: true });
+    group.push(...l.path);
+    if (strong && l.kind === "ride") {
+      for (const p of [l.path[0], l.path[l.path.length - 1]])
+        L.circleMarker(p, { radius: 5, color: "#fff", weight: 2, fillColor: legColor(l), fillOpacity: 1 }).addTo(routeLayer);
+    }
+  }
+  return group;
+}
+
+function render(fit) {
+  if (!routes.length) { $("out").innerHTML = '<div class="err">Rota bulunamadı. (Seçtiğin noktalar ağa uzak ya da bu saatte sefer yok.)</div>'; routeLayer.clearLayers(); return; }
+  $("out").innerHTML = "";
+  routes.forEach((r, i) => {
+    const total = r.legs.reduce((s, l) => s + Math.max(l.minutes, 1), 0);
+    const card = document.createElement("div"); card.className = "card" + (i === selected ? " sel" : "");
+    const bar = r.legs.map((l) => `<div class="seg ${l.kind === "walk" ? "walk" : ""}" style="flex:${Math.max(l.minutes, 1) / total};${l.kind === "walk" ? "" : "background:" + legColor(l)}" title="${l.mode_tr} ${l.line || ""}">${l.kind === "walk" ? "🚶" : (l.line.length > 6 ? l.mode_tr : l.line)}</div>`).join("");
+    const steps = r.legs.map((l) => l.kind === "walk"
+      ? `<li style="--c:${COLORS.walk}">Yürü ${l.minutes} dk (${l.meters} m): ${l.from} → ${l.to}</li>`
+      : `<li style="--c:${legColor(l)}"><b>${l.mode_tr} ${l.line}</b> ${l.depart} → ${l.arrive}<br>${l.from} → ${l.to} · ${l.stops} durak${l.wait_min >= 1 ? " · bekleme " + l.wait_min + " dk" : ""}</li>`).join("");
+    card.innerHTML = `<div class="top"><span class="mins">${r.minutes} dk</span><span class="meta">${r.depart} → ${r.arrive}</span></div>
+      <div class="meta">${r.transfers} aktarma · ${r.walk_meters} m yürüme</div>
+      <div class="tags">${r.labels.map((t) => `<span class="tag">${t}</span>`).join("")}</div>
+      <div class="bar">${bar}</div><ol class="legs">${steps}</ol>`;
+    card.onclick = () => { selected = i; render(false); };
+    $("out").appendChild(card);
+  });
+  drawRoute();
+  if (fit !== false) {
+    const pts2 = routes[selected].legs.flatMap((l) => l.path);
+    if (pts2.length) map.fitBounds(L.latLngBounds(pts2), { padding: [50, 50] });
+  }
+}
+
+fetch("/api/network").then((r) => r.json()).then((net) => {
+  const modes = new Set();
+  for (const ln of net.lines) {
+    modes.add(ln.mode);
+    for (const seg of ln.segments)
+      L.polyline(seg, { color: COLORS[ln.mode] || "#444", weight: 3, opacity: .5 }).addTo(netLayer);
+  }
+  for (const s of net.stops)
+    L.circleMarker([s.lat, s.lon], { radius: 3.5, color: "#555", weight: 1, fillColor: "#fff", fillOpacity: 1 })
+      .bindTooltip(s.name).addTo(netLayer);
+  $("legend").innerHTML = [...modes].map((m) => `<span><i style="background:${COLORS[m] || "#444"}"></i>${MODE_TR[m] || m}</span>`).join("")
+    + `<span><i style="background:${COLORS.walk}"></i>Yürüyüş</span>`;
+  $("warn").textContent = net.demo
+    ? "Demo ağı: metro, tramvay ve füniküler hatları örnek (gerçek olmayan) veridir. Vapur seferleri istanbulasim tarifesinden, saat bazlıdır."
+    : "";
+  $("warn").style.display = net.demo ? "" : "none";
+});
+</script>
+</body>
+</html>

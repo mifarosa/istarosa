@@ -101,14 +101,14 @@ def dijkstra(g: Graph, access: dict[int, tuple[float, float]], egress: dict[int,
 
 
 def alternatives(g, access, egress, prof: Profile, depart: float, origin_name: str, dest_name: str,
-                 k: int = 3, factor: float = 1.6, max_iter: int = 8) -> list[Itinerary]:
+                 origin_xy=None, dest_xy=None, k: int = 3, factor: float = 1.6, max_iter: int = 8) -> list[Itinerary]:
     penalty: dict[int, float] = {}
     found: dict[tuple, Itinerary] = {}
     for _ in range(max_iter):
         steps = dijkstra(g, access, egress, prof, depart, penalty)
         if steps is None:
             break
-        it = build_itinerary(steps, g, origin_name, dest_name, depart)
+        it = build_itinerary(steps, g, origin_name, dest_name, depart, origin_xy, dest_xy)
         found.setdefault(it.signature, it)
         if len(found) >= k:
             break
@@ -130,13 +130,13 @@ def plan(g: Graph, origin: tuple[float, float], dest: tuple[float, float], depar
     if straight <= WALK_ONLY_MAX_M:
         meters = straight * WALK_DETOUR
         secs = meters / WALK_SPEED_MPS
-        walk = Leg("walk", origin_name, dest_name, depart, depart + secs, meters)
+        walk = Leg("walk", origin_name, dest_name, depart, depart + secs, meters, path=[origin, dest])
         cands[("walk",)] = Itinerary(depart, depart + secs, [walk], ("walk",), ["Yürüyerek"])
 
     if access and egress:
         for name in profiles:
             prof = PROFILES[name]
-            for rank, it in enumerate(alternatives(g, access, egress, prof, depart, origin_name, dest_name, k=2)):
+            for rank, it in enumerate(alternatives(g, access, egress, prof, depart, origin_name, dest_name, origin, dest, k=2)):
                 known = cands.get(it.signature)
                 if known is None or it.arrive < known.arrive:
                     it.labels = (known.labels if known else []) + ([prof.label] if rank == 0 else [])
