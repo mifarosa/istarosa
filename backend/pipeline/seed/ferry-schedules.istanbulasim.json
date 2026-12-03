@@ -1,0 +1,3717 @@
+{
+  "fetchedAtUtc": "2026-05-24T00:23:07.447Z",
+  "effectiveAs": "2026-05-22",
+  "routes": [
+    {
+      "id": "eminonu-kadikoy",
+      "operator": "sehirhatlari",
+      "terminal": "eminonu",
+      "nameZh": "Eminönü - Kadıköy",
+      "nameEn": "Eminönü - Kadıköy",
+      "journeyMinutes": 25,
+      "effectiveDate": "2026-05-22",
+      "sourceUrl": "https://sehirhatlari.istanbul/tr/seferler/ic-hatlar/istanbul-ici-hatlar/kadikoy-karakoy-eminonu-163",
+      "notes": [
+        "Şehir Hatları resmi tarife tablosundan üretildi.",
+        "Yön bazlı süreler resmi varış kolonlarından hesaplanır."
+      ],
+      "directions": [
+        {
+          "header": "Eminönü → Kadıköy",
+          "from": "Eminönü",
+          "to": "Kadıköy",
+          "journeyMinutes": 20,
+          "day": [
+            {
+              "time": "07:15",
+              "markers": "**"
+            },
+            {
+              "time": "07:30"
+            },
+            {
+              "time": "07:50"
+            },
+            {
+              "time": "08:10"
+            },
+            {
+              "time": "08:30"
+            },
+            {
+              "time": "08:50"
+            },
+            {
+              "time": "09:10"
+            },
+            {
+              "time": "09:35"
+            },
+            {
+              "time": "09:55"
+            },
+            {
+              "time": "10:15"
+            },
+            {
+              "time": "10:35"
+            },
+            {
+              "time": "10:55"
+            },
+            {
+              "time": "11:15"
+            },
+            {
+              "time": "11:35"
+            },
+            {
+              "time": "11:55"
+            },
+            {
+              "time": "12:15"
+            },
+            {
+              "time": "12:35"
+            },
+            {
+              "time": "12:55"
+            },
+            {
+              "time": "13:15"
+            },
+            {
+              "time": "13:35"
+            },
+            {
+              "time": "13:55"
+            },
+            {
+              "time": "14:15"
+            },
+            {
+              "time": "14:35"
+            },
+            {
+              "time": "14:55"
+            },
+            {
+              "time": "15:15"
+            },
+            {
+              "time": "15:35"
+            },
+            {
+              "time": "15:55"
+            },
+            {
+              "time": "16:15"
+            },
+            {
+              "time": "16:35"
+            },
+            {
+              "time": "16:55"
+            },
+            {
+              "time": "17:15"
+            },
+            {
+              "time": "17:35"
+            },
+            {
+              "time": "17:55"
+            },
+            {
+              "time": "18:15"
+            },
+            {
+              "time": "18:35"
+            },
+            {
+              "time": "18:55"
+            },
+            {
+              "time": "19:15"
+            },
+            {
+              "time": "19:35"
+            },
+            {
+              "time": "19:55"
+            },
+            {
+              "time": "20:15"
+            },
+            {
+              "time": "20:35"
+            },
+            {
+              "time": "21:05"
+            }
+          ],
+          "night": []
+        },
+        {
+          "header": "Kadıköy → Eminönü",
+          "from": "Kadıköy",
+          "to": "Eminönü",
+          "journeyMinutes": 30,
+          "day": [
+            {
+              "time": "06:45",
+              "markers": "**"
+            },
+            {
+              "time": "07:00"
+            },
+            {
+              "time": "07:20"
+            },
+            {
+              "time": "07:40"
+            },
+            {
+              "time": "08:00"
+            },
+            {
+              "time": "08:20"
+            },
+            {
+              "time": "08:40"
+            },
+            {
+              "time": "09:00"
+            },
+            {
+              "time": "09:20"
+            },
+            {
+              "time": "09:40"
+            },
+            {
+              "time": "10:00"
+            },
+            {
+              "time": "10:20"
+            },
+            {
+              "time": "10:40"
+            },
+            {
+              "time": "11:00"
+            },
+            {
+              "time": "11:20"
+            },
+            {
+              "time": "11:40"
+            },
+            {
+              "time": "12:00"
+            },
+            {
+              "time": "12:20"
+            },
+            {
+              "time": "12:40"
+            },
+            {
+              "time": "13:00"
+            },
+            {
+              "time": "13:20"
+            },
+            {
+              "time": "13:40"
+            },
+            {
+              "time": "14:00"
+            },
+            {
+              "time": "14:20"
+            },
+            {
+              "time": "14:40"
+            },
+            {
+              "time": "15:00"
+            },
+            {
+              "time": "15:20"
+            },
+            {
+              "time": "15:40"
+            },
+            {
+              "time": "16:00"
+            },
+            {
+              "time": "16:20"
+            },
+            {
+              "time": "16:40"
+            },
+            {
+              "time": "17:00"
+            },
+            {
+              "time": "17:20"
+            },
+            {
+              "time": "17:40"
+            },
+            {
+              "time": "18:00"
+            },
+            {
+              "time": "18:20"
+            },
+            {
+              "time": "18:40"
+            },
+            {
+              "time": "19:00"
+            },
+            {
+              "time": "19:20"
+            },
+            {
+              "time": "19:40"
+            },
+            {
+              "time": "20:00"
+            },
+            {
+              "time": "20:30"
+            }
+          ],
+          "night": []
+        }
+      ]
+    },
+    {
+      "id": "eminonu-uskudar",
+      "operator": "sehirhatlari",
+      "terminal": "eminonu",
+      "nameZh": "Eminönü - Üsküdar",
+      "nameEn": "Eminönü - Üsküdar",
+      "journeyMinutes": 18,
+      "effectiveDate": "2026-05-22",
+      "sourceUrl": "https://sehirhatlari.istanbul/tr/seferler/ic-hatlar/istanbul-ici-hatlar/uskudar-karakoy-eminonu-164",
+      "notes": [
+        "Şehir Hatları resmi tarife tablosundan üretildi.",
+        "Yön bazlı süreler resmi varış kolonlarından hesaplanır."
+      ],
+      "directions": [
+        {
+          "header": "Eminönü → Üsküdar",
+          "from": "Eminönü",
+          "to": "Üsküdar",
+          "journeyMinutes": 15,
+          "day": [
+            {
+              "time": "06:40",
+              "markers": "*"
+            },
+            {
+              "time": "07:00",
+              "markers": "*"
+            },
+            {
+              "time": "07:20"
+            },
+            {
+              "time": "07:40"
+            },
+            {
+              "time": "08:00"
+            },
+            {
+              "time": "08:20"
+            },
+            {
+              "time": "08:40"
+            },
+            {
+              "time": "09:00"
+            },
+            {
+              "time": "09:25"
+            },
+            {
+              "time": "09:45"
+            },
+            {
+              "time": "10:05"
+            },
+            {
+              "time": "10:25"
+            },
+            {
+              "time": "10:45"
+            },
+            {
+              "time": "11:05"
+            },
+            {
+              "time": "11:25"
+            },
+            {
+              "time": "11:45"
+            },
+            {
+              "time": "12:05"
+            },
+            {
+              "time": "12:25"
+            },
+            {
+              "time": "12:45"
+            },
+            {
+              "time": "13:05"
+            },
+            {
+              "time": "13:25"
+            },
+            {
+              "time": "13:45"
+            },
+            {
+              "time": "14:05"
+            },
+            {
+              "time": "14:25"
+            },
+            {
+              "time": "14:45"
+            },
+            {
+              "time": "15:05"
+            },
+            {
+              "time": "15:25"
+            },
+            {
+              "time": "15:45"
+            },
+            {
+              "time": "16:05"
+            },
+            {
+              "time": "16:25"
+            },
+            {
+              "time": "16:45"
+            },
+            {
+              "time": "17:05"
+            },
+            {
+              "time": "17:25"
+            },
+            {
+              "time": "17:45"
+            },
+            {
+              "time": "18:05"
+            },
+            {
+              "time": "18:25"
+            },
+            {
+              "time": "18:45"
+            },
+            {
+              "time": "19:00"
+            },
+            {
+              "time": "19:20"
+            },
+            {
+              "time": "19:40"
+            },
+            {
+              "time": "20:00"
+            },
+            {
+              "time": "20:30"
+            },
+            {
+              "time": "21:00"
+            },
+            {
+              "time": "21:30"
+            },
+            {
+              "time": "22:00"
+            },
+            {
+              "time": "22:30"
+            }
+          ],
+          "night": []
+        },
+        {
+          "header": "Üsküdar → Eminönü",
+          "from": "Üsküdar",
+          "to": "Eminönü",
+          "journeyMinutes": 20,
+          "day": [
+            {
+              "time": "06:25",
+              "markers": "*"
+            },
+            {
+              "time": "06:40",
+              "markers": "*"
+            },
+            {
+              "time": "07:00"
+            },
+            {
+              "time": "07:20"
+            },
+            {
+              "time": "07:40"
+            },
+            {
+              "time": "08:00"
+            },
+            {
+              "time": "08:20"
+            },
+            {
+              "time": "08:40"
+            },
+            {
+              "time": "09:00"
+            },
+            {
+              "time": "09:20"
+            },
+            {
+              "time": "09:40"
+            },
+            {
+              "time": "10:00"
+            },
+            {
+              "time": "10:20"
+            },
+            {
+              "time": "10:40"
+            },
+            {
+              "time": "11:00"
+            },
+            {
+              "time": "11:20"
+            },
+            {
+              "time": "11:40"
+            },
+            {
+              "time": "12:00"
+            },
+            {
+              "time": "12:20"
+            },
+            {
+              "time": "12:40"
+            },
+            {
+              "time": "13:00"
+            },
+            {
+              "time": "13:20"
+            },
+            {
+              "time": "13:40"
+            },
+            {
+              "time": "14:00"
+            },
+            {
+              "time": "14:20"
+            },
+            {
+              "time": "14:40"
+            },
+            {
+              "time": "15:00"
+            },
+            {
+              "time": "15:20"
+            },
+            {
+              "time": "15:40"
+            },
+            {
+              "time": "16:00"
+            },
+            {
+              "time": "16:20"
+            },
+            {
+              "time": "16:40"
+            },
+            {
+              "time": "17:00"
+            },
+            {
+              "time": "17:20"
+            },
+            {
+              "time": "17:40"
+            },
+            {
+              "time": "18:00"
+            },
+            {
+              "time": "18:20"
+            },
+            {
+              "time": "18:40"
+            },
+            {
+              "time": "19:00"
+            },
+            {
+              "time": "19:20"
+            },
+            {
+              "time": "19:40"
+            },
+            {
+              "time": "20:00"
+            },
+            {
+              "time": "20:30"
+            },
+            {
+              "time": "21:00"
+            },
+            {
+              "time": "21:30"
+            },
+            {
+              "time": "22:00"
+            }
+          ],
+          "night": []
+        }
+      ]
+    },
+    {
+      "id": "uskudar-eminonu",
+      "operator": "sehirhatlari",
+      "terminal": "uskudar",
+      "nameZh": "Üsküdar - Eminönü",
+      "nameEn": "Üsküdar - Eminönü",
+      "journeyMinutes": 18,
+      "effectiveDate": "2026-05-22",
+      "sourceUrl": "https://sehirhatlari.istanbul/tr/seferler/ic-hatlar/istanbul-ici-hatlar/uskudar-karakoy-eminonu-164",
+      "notes": [
+        "Şehir Hatları resmi tarife tablosundan üretildi.",
+        "Yön bazlı süreler resmi varış kolonlarından hesaplanır."
+      ],
+      "directions": [
+        {
+          "header": "Üsküdar → Eminönü",
+          "from": "Üsküdar",
+          "to": "Eminönü",
+          "journeyMinutes": 20,
+          "day": [
+            {
+              "time": "06:25",
+              "markers": "*"
+            },
+            {
+              "time": "06:40",
+              "markers": "*"
+            },
+            {
+              "time": "07:00"
+            },
+            {
+              "time": "07:20"
+            },
+            {
+              "time": "07:40"
+            },
+            {
+              "time": "08:00"
+            },
+            {
+              "time": "08:20"
+            },
+            {
+              "time": "08:40"
+            },
+            {
+              "time": "09:00"
+            },
+            {
+              "time": "09:20"
+            },
+            {
+              "time": "09:40"
+            },
+            {
+              "time": "10:00"
+            },
+            {
+              "time": "10:20"
+            },
+            {
+              "time": "10:40"
+            },
+            {
+              "time": "11:00"
+            },
+            {
+              "time": "11:20"
+            },
+            {
+              "time": "11:40"
+            },
+            {
+              "time": "12:00"
+            },
+            {
+              "time": "12:20"
+            },
+            {
+              "time": "12:40"
+            },
+            {
+              "time": "13:00"
+            },
+            {
+              "time": "13:20"
+            },
+            {
+              "time": "13:40"
+            },
+            {
+              "time": "14:00"
+            },
+            {
+              "time": "14:20"
+            },
+            {
+              "time": "14:40"
+            },
+            {
+              "time": "15:00"
+            },
+            {
+              "time": "15:20"
+            },
+            {
+              "time": "15:40"
+            },
+            {
+              "time": "16:00"
+            },
+            {
+              "time": "16:20"
+            },
+            {
+              "time": "16:40"
+            },
+            {
+              "time": "17:00"
+            },
+            {
+              "time": "17:20"
+            },
+            {
+              "time": "17:40"
+            },
+            {
+              "time": "18:00"
+            },
+            {
+              "time": "18:20"
+            },
+            {
+              "time": "18:40"
+            },
+            {
+              "time": "19:00"
+            },
+            {
+              "time": "19:20"
+            },
+            {
+              "time": "19:40"
+            },
+            {
+              "time": "20:00"
+            },
+            {
+              "time": "20:30"
+            },
+            {
+              "time": "21:00"
+            },
+            {
+              "time": "21:30"
+            },
+            {
+              "time": "22:00"
+            }
+          ],
+          "night": []
+        },
+        {
+          "header": "Eminönü → Üsküdar",
+          "from": "Eminönü",
+          "to": "Üsküdar",
+          "journeyMinutes": 15,
+          "day": [
+            {
+              "time": "06:40",
+              "markers": "*"
+            },
+            {
+              "time": "07:00",
+              "markers": "*"
+            },
+            {
+              "time": "07:20"
+            },
+            {
+              "time": "07:40"
+            },
+            {
+              "time": "08:00"
+            },
+            {
+              "time": "08:20"
+            },
+            {
+              "time": "08:40"
+            },
+            {
+              "time": "09:00"
+            },
+            {
+              "time": "09:25"
+            },
+            {
+              "time": "09:45"
+            },
+            {
+              "time": "10:05"
+            },
+            {
+              "time": "10:25"
+            },
+            {
+              "time": "10:45"
+            },
+            {
+              "time": "11:05"
+            },
+            {
+              "time": "11:25"
+            },
+            {
+              "time": "11:45"
+            },
+            {
+              "time": "12:05"
+            },
+            {
+              "time": "12:25"
+            },
+            {
+              "time": "12:45"
+            },
+            {
+              "time": "13:05"
+            },
+            {
+              "time": "13:25"
+            },
+            {
+              "time": "13:45"
+            },
+            {
+              "time": "14:05"
+            },
+            {
+              "time": "14:25"
+            },
+            {
+              "time": "14:45"
+            },
+            {
+              "time": "15:05"
+            },
+            {
+              "time": "15:25"
+            },
+            {
+              "time": "15:45"
+            },
+            {
+              "time": "16:05"
+            },
+            {
+              "time": "16:25"
+            },
+            {
+              "time": "16:45"
+            },
+            {
+              "time": "17:05"
+            },
+            {
+              "time": "17:25"
+            },
+            {
+              "time": "17:45"
+            },
+            {
+              "time": "18:05"
+            },
+            {
+              "time": "18:25"
+            },
+            {
+              "time": "18:45"
+            },
+            {
+              "time": "19:00"
+            },
+            {
+              "time": "19:20"
+            },
+            {
+              "time": "19:40"
+            },
+            {
+              "time": "20:00"
+            },
+            {
+              "time": "20:30"
+            },
+            {
+              "time": "21:00"
+            },
+            {
+              "time": "21:30"
+            },
+            {
+              "time": "22:00"
+            },
+            {
+              "time": "22:30"
+            }
+          ],
+          "night": []
+        }
+      ]
+    },
+    {
+      "id": "yenikapu-adalar",
+      "operator": "sehirhatlari",
+      "terminal": "yenikapu",
+      "nameZh": "Yenikapı - Adalar",
+      "nameEn": "Yenikapı – Adalar",
+      "journeyMinutes": 80,
+      "effectiveDate": "2026-05-24",
+      "directions": [
+        {
+          "header": "Yenikapı → Büyükada",
+          "from": "Yenikapı",
+          "to": "Büyükada (Adalar)",
+          "day": [
+            {
+              "time": "07:30",
+              "serviceDays": [
+                "sat",
+                "weekday"
+              ]
+            },
+            {
+              "time": "07:45"
+            },
+            {
+              "time": "08:15",
+              "serviceDays": [
+                "sun"
+              ]
+            },
+            {
+              "time": "08:45",
+              "serviceDays": [
+                "sat",
+                "weekday"
+              ]
+            },
+            {
+              "time": "09:45",
+              "serviceDays": [
+                "sun"
+              ]
+            },
+            {
+              "time": "11:00"
+            },
+            {
+              "time": "15:15"
+            },
+            {
+              "time": "17:15"
+            },
+            {
+              "time": "18:15"
+            },
+            {
+              "time": "18:25"
+            }
+          ],
+          "night": []
+        },
+        {
+          "header": "Büyükada → Yenikapı",
+          "from": "Büyükada (Adalar)",
+          "to": "Yenikapı",
+          "day": [
+            {
+              "time": "07:00",
+              "serviceDays": [
+                "sat",
+                "weekday"
+              ]
+            },
+            {
+              "time": "07:05",
+              "serviceDays": [
+                "sun"
+              ]
+            },
+            {
+              "time": "07:10",
+              "serviceDays": [
+                "sat",
+                "weekday"
+              ]
+            },
+            {
+              "time": "07:40",
+              "serviceDays": [
+                "sat",
+                "weekday"
+              ]
+            },
+            {
+              "time": "08:15",
+              "serviceDays": [
+                "sun"
+              ]
+            },
+            {
+              "time": "08:45",
+              "serviceDays": [
+                "sun"
+              ]
+            },
+            {
+              "time": "12:00"
+            },
+            {
+              "time": "12:30"
+            },
+            {
+              "time": "15:30"
+            },
+            {
+              "time": "16:00"
+            },
+            {
+              "time": "18:00"
+            },
+            {
+              "time": "18:30"
+            }
+          ],
+          "night": []
+        }
+      ],
+      "notes": [
+        "İBB GTFS veri tabanından (2024-03-13) otomatik zenginleştirildi."
+      ]
+    },
+    {
+      "id": "yenikapu-yalova",
+      "operator": "ido",
+      "terminal": "yenikapu",
+      "nameZh": "Yenikapı - Yalova",
+      "nameEn": "Yenikapı – Yalova",
+      "journeyMinutes": 70,
+      "effectiveDate": null,
+      "directions": [
+        {
+          "header": "Yenikapı → Yalova",
+          "from": "Yenikapı",
+          "to": "Yalova",
+          "day": [
+            {
+              "time": "07:00"
+            },
+            {
+              "time": "09:00"
+            },
+            {
+              "time": "11:00"
+            },
+            {
+              "time": "13:30"
+            },
+            {
+              "time": "16:00"
+            },
+            {
+              "time": "18:30"
+            },
+            {
+              "time": "21:00"
+            }
+          ],
+          "night": []
+        },
+        {
+          "header": "Yalova → Yenikapı",
+          "from": "Yalova",
+          "to": "Yenikapı",
+          "day": [
+            {
+              "time": "08:15"
+            },
+            {
+              "time": "10:15"
+            },
+            {
+              "time": "12:15"
+            },
+            {
+              "time": "14:45"
+            },
+            {
+              "time": "17:15"
+            },
+            {
+              "time": "19:45"
+            },
+            {
+              "time": "22:15"
+            }
+          ],
+          "night": []
+        }
+      ]
+    },
+    {
+      "id": "eminonu-bogaz",
+      "operator": "sehirhatlari",
+      "terminal": "eminonu",
+      "nameZh": "Boğaz Hattı",
+      "nameEn": "Bosphorus Line",
+      "journeyMinutes": 90,
+      "effectiveDate": "2026-05-24",
+      "directions": [
+        {
+          "header": "Eminönü → Anadolu Kavağı",
+          "from": "Eminönü",
+          "to": "Anadolu Kavağı",
+          "day": [
+            {
+              "time": "06:40",
+              "serviceDays": [
+                "sat",
+                "weekday"
+              ]
+            },
+            {
+              "time": "06:55",
+              "serviceDays": [
+                "sun",
+                "weekday"
+              ]
+            },
+            {
+              "time": "07:00",
+              "serviceDays": [
+                "weekday"
+              ]
+            },
+            {
+              "time": "07:25",
+              "serviceDays": [
+                "sat",
+                "weekday"
+              ]
+            },
+            {
+              "time": "07:30"
+            },
+            {
+              "time": "07:35",
+              "serviceDays": [
+                "weekday"
+              ]
+            },
+            {
+              "time": "07:50",
+              "serviceDays": [
+                "weekday"
+              ]
+            },
+            {
+              "time": "07:55",
+              "serviceDays": [
+                "weekday"
+              ]
+            },
+            {
+              "time": "08:00",
+              "serviceDays": [
+                "sat"
+              ]
+            },
+            {
+              "time": "08:05",
+              "serviceDays": [
+                "weekday"
+              ]
+            },
+            {
+              "time": "08:10",
+              "serviceDays": [
+                "sat",
+                "weekday"
+              ]
+            },
+            {
+              "time": "08:40",
+              "serviceDays": [
+                "weekday"
+              ]
+            },
+            {
+              "time": "09:00",
+              "serviceDays": [
+                "sun"
+              ]
+            },
+            {
+              "time": "10:35"
+            },
+            {
+              "time": "11:45",
+              "serviceDays": [
+                "weekday"
+              ]
+            },
+            {
+              "time": "12:30",
+              "serviceDays": [
+                "weekday"
+              ]
+            },
+            {
+              "time": "13:30",
+              "serviceDays": [
+                "weekday"
+              ]
+            },
+            {
+              "time": "14:15",
+              "serviceDays": [
+                "weekday"
+              ]
+            },
+            {
+              "time": "14:30",
+              "serviceDays": [
+                "sat",
+                "sun"
+              ]
+            },
+            {
+              "time": "15:15",
+              "serviceDays": [
+                "weekday"
+              ]
+            },
+            {
+              "time": "16:00",
+              "serviceDays": [
+                "weekday"
+              ]
+            },
+            {
+              "time": "16:15",
+              "serviceDays": [
+                "weekday"
+              ]
+            },
+            {
+              "time": "16:50",
+              "serviceDays": [
+                "sat",
+                "weekday"
+              ]
+            },
+            {
+              "time": "17:00",
+              "serviceDays": [
+                "weekday"
+              ]
+            },
+            {
+              "time": "17:10",
+              "serviceDays": [
+                "weekday"
+              ]
+            },
+            {
+              "time": "17:15",
+              "serviceDays": [
+                "weekday"
+              ]
+            },
+            {
+              "time": "17:40",
+              "serviceDays": [
+                "sat",
+                "weekday"
+              ]
+            },
+            {
+              "time": "17:45",
+              "serviceDays": [
+                "weekday"
+              ]
+            },
+            {
+              "time": "17:55",
+              "serviceDays": [
+                "sat"
+              ]
+            },
+            {
+              "time": "18:10",
+              "serviceDays": [
+                "sat",
+                "weekday"
+              ]
+            },
+            {
+              "time": "18:20",
+              "serviceDays": [
+                "sun",
+                "weekday"
+              ]
+            },
+            {
+              "time": "18:25",
+              "serviceDays": [
+                "weekday"
+              ]
+            },
+            {
+              "time": "18:35",
+              "serviceDays": [
+                "weekday"
+              ]
+            },
+            {
+              "time": "18:40",
+              "serviceDays": [
+                "weekday"
+              ]
+            },
+            {
+              "time": "19:00",
+              "serviceDays": [
+                "weekday"
+              ]
+            },
+            {
+              "time": "19:10",
+              "serviceDays": [
+                "weekday"
+              ]
+            },
+            {
+              "time": "19:15",
+              "serviceDays": [
+                "weekday"
+              ]
+            },
+            {
+              "time": "19:30",
+              "serviceDays": [
+                "weekday"
+              ]
+            },
+            {
+              "time": "19:35",
+              "serviceDays": [
+                "weekday"
+              ]
+            },
+            {
+              "time": "20:00",
+              "serviceDays": [
+                "weekday"
+              ]
+            }
+          ],
+          "night": []
+        },
+        {
+          "header": "Anadolu Kavağı → Eminönü",
+          "from": "Anadolu Kavağı",
+          "to": "Eminönü",
+          "day": [
+            {
+              "time": "06:15",
+              "serviceDays": [
+                "sat",
+                "weekday"
+              ]
+            },
+            {
+              "time": "06:50",
+              "serviceDays": [
+                "weekday"
+              ]
+            },
+            {
+              "time": "07:00",
+              "serviceDays": [
+                "sat",
+                "weekday"
+              ]
+            },
+            {
+              "time": "07:05",
+              "serviceDays": [
+                "sat",
+                "weekday"
+              ]
+            },
+            {
+              "time": "07:15"
+            },
+            {
+              "time": "07:25",
+              "serviceDays": [
+                "weekday"
+              ]
+            },
+            {
+              "time": "07:30",
+              "serviceDays": [
+                "weekday"
+              ]
+            },
+            {
+              "time": "07:35",
+              "serviceDays": [
+                "weekday"
+              ]
+            },
+            {
+              "time": "07:50",
+              "serviceDays": [
+                "weekday"
+              ]
+            },
+            {
+              "time": "08:00"
+            },
+            {
+              "time": "08:25",
+              "serviceDays": [
+                "weekday"
+              ]
+            },
+            {
+              "time": "08:45",
+              "serviceDays": [
+                "weekday"
+              ]
+            },
+            {
+              "time": "09:00",
+              "serviceDays": [
+                "sun"
+              ]
+            },
+            {
+              "time": "09:30",
+              "serviceDays": [
+                "weekday"
+              ]
+            },
+            {
+              "time": "11:00",
+              "serviceDays": [
+                "weekday"
+              ]
+            },
+            {
+              "time": "12:00",
+              "serviceDays": [
+                "weekday"
+              ]
+            },
+            {
+              "time": "13:45",
+              "serviceDays": [
+                "weekday"
+              ]
+            },
+            {
+              "time": "14:30",
+              "serviceDays": [
+                "weekday"
+              ]
+            },
+            {
+              "time": "15:00"
+            },
+            {
+              "time": "15:30",
+              "serviceDays": [
+                "weekday"
+              ]
+            },
+            {
+              "time": "15:45",
+              "serviceDays": [
+                "weekday"
+              ]
+            },
+            {
+              "time": "16:20",
+              "serviceDays": [
+                "sat",
+                "sun"
+              ]
+            },
+            {
+              "time": "17:00",
+              "serviceDays": [
+                "weekday"
+              ]
+            },
+            {
+              "time": "17:20",
+              "serviceDays": [
+                "weekday"
+              ]
+            },
+            {
+              "time": "17:30",
+              "serviceDays": [
+                "weekday"
+              ]
+            },
+            {
+              "time": "17:45",
+              "serviceDays": [
+                "weekday"
+              ]
+            },
+            {
+              "time": "18:05",
+              "serviceDays": [
+                "weekday"
+              ]
+            },
+            {
+              "time": "18:20",
+              "serviceDays": [
+                "weekday"
+              ]
+            },
+            {
+              "time": "18:30",
+              "serviceDays": [
+                "weekday"
+              ]
+            },
+            {
+              "time": "18:50",
+              "serviceDays": [
+                "weekday"
+              ]
+            },
+            {
+              "time": "19:30",
+              "serviceDays": [
+                "weekday"
+              ]
+            }
+          ],
+          "night": []
+        }
+      ],
+      "notes": [
+        "İBB GTFS veri tabanından (2024-03-13) otomatik zenginleştirildi."
+      ]
+    },
+    {
+      "id": "kadikoy-adalar",
+      "operator": "sehirhatlari",
+      "terminal": "kadikoy",
+      "nameZh": "Kadıköy - Adalar",
+      "nameEn": "Kadıköy – Adalar",
+      "journeyMinutes": 55,
+      "effectiveDate": "2026-05-24",
+      "directions": [
+        {
+          "header": "Kadıköy → Büyükada",
+          "from": "Kadıköy",
+          "to": "Büyükada (Adalar)",
+          "day": [
+            {
+              "time": "08:00"
+            },
+            {
+              "time": "08:30",
+              "serviceDays": [
+                "sun"
+              ]
+            },
+            {
+              "time": "09:00",
+              "serviceDays": [
+                "sat",
+                "weekday"
+              ]
+            },
+            {
+              "time": "09:10",
+              "serviceDays": [
+                "sun"
+              ]
+            },
+            {
+              "time": "09:25",
+              "serviceDays": [
+                "sun"
+              ]
+            },
+            {
+              "time": "10:10"
+            },
+            {
+              "time": "12:00"
+            },
+            {
+              "time": "14:00"
+            },
+            {
+              "time": "19:40"
+            },
+            {
+              "time": "21:40"
+            },
+            {
+              "time": "23:00"
+            }
+          ],
+          "night": []
+        },
+        {
+          "header": "Büyükada → Kadıköy",
+          "from": "Büyükada (Adalar)",
+          "to": "Kadıköy",
+          "day": [
+            {
+              "time": "05:45",
+              "serviceDays": [
+                "sat",
+                "weekday"
+              ]
+            },
+            {
+              "time": "06:15",
+              "serviceDays": [
+                "sun"
+              ]
+            },
+            {
+              "time": "06:35",
+              "serviceDays": [
+                "sat",
+                "weekday"
+              ]
+            },
+            {
+              "time": "06:40",
+              "serviceDays": [
+                "sun"
+              ]
+            },
+            {
+              "time": "07:00",
+              "serviceDays": [
+                "sun"
+              ]
+            },
+            {
+              "time": "07:10",
+              "serviceDays": [
+                "sun"
+              ]
+            },
+            {
+              "time": "07:40",
+              "serviceDays": [
+                "sat",
+                "weekday"
+              ]
+            },
+            {
+              "time": "07:45",
+              "serviceDays": [
+                "sun"
+              ]
+            },
+            {
+              "time": "09:00"
+            },
+            {
+              "time": "10:30"
+            },
+            {
+              "time": "15:00"
+            },
+            {
+              "time": "16:00"
+            },
+            {
+              "time": "17:30"
+            },
+            {
+              "time": "18:30"
+            },
+            {
+              "time": "19:30"
+            }
+          ],
+          "night": []
+        }
+      ],
+      "notes": [
+        "İBB GTFS veri tabanından (2024-03-13) otomatik zenginleştirildi."
+      ]
+    },
+    {
+      "id": "besiktas-uskudar",
+      "operator": "turyol",
+      "terminal": "besiktas",
+      "nameZh": "Beşiktaş - Üsküdar",
+      "nameEn": "Beşiktaş – Üsküdar",
+      "journeyMinutes": 8,
+      "effectiveDate": null,
+      "directions": [
+        {
+          "header": "Beşiktaş → Üsküdar",
+          "from": "Beşiktaş",
+          "to": "Üsküdar",
+          "day": [
+            {
+              "time": "07:00"
+            },
+            {
+              "time": "07:20"
+            },
+            {
+              "time": "07:40"
+            },
+            {
+              "time": "08:00"
+            },
+            {
+              "time": "08:20"
+            },
+            {
+              "time": "08:40"
+            },
+            {
+              "time": "09:00"
+            },
+            {
+              "time": "09:20"
+            },
+            {
+              "time": "09:40"
+            },
+            {
+              "time": "10:00"
+            },
+            {
+              "time": "10:30"
+            },
+            {
+              "time": "11:00"
+            },
+            {
+              "time": "11:30"
+            },
+            {
+              "time": "12:00"
+            },
+            {
+              "time": "12:30"
+            },
+            {
+              "time": "13:00"
+            },
+            {
+              "time": "13:30"
+            },
+            {
+              "time": "14:00"
+            },
+            {
+              "time": "14:30"
+            },
+            {
+              "time": "15:00"
+            },
+            {
+              "time": "15:30"
+            },
+            {
+              "time": "16:00"
+            },
+            {
+              "time": "16:20"
+            },
+            {
+              "time": "16:40"
+            },
+            {
+              "time": "17:00"
+            },
+            {
+              "time": "17:20"
+            },
+            {
+              "time": "17:40"
+            },
+            {
+              "time": "18:00"
+            },
+            {
+              "time": "18:20"
+            },
+            {
+              "time": "18:40"
+            },
+            {
+              "time": "19:00"
+            },
+            {
+              "time": "19:30"
+            },
+            {
+              "time": "20:00"
+            },
+            {
+              "time": "20:30"
+            },
+            {
+              "time": "21:00"
+            },
+            {
+              "time": "21:30"
+            }
+          ],
+          "night": []
+        },
+        {
+          "header": "Üsküdar → Beşiktaş",
+          "from": "Üsküdar",
+          "to": "Beşiktaş",
+          "day": [
+            {
+              "time": "07:10"
+            },
+            {
+              "time": "07:30"
+            },
+            {
+              "time": "07:50"
+            },
+            {
+              "time": "08:10"
+            },
+            {
+              "time": "08:30"
+            },
+            {
+              "time": "08:50"
+            },
+            {
+              "time": "09:10"
+            },
+            {
+              "time": "09:30"
+            },
+            {
+              "time": "09:50"
+            },
+            {
+              "time": "10:10"
+            },
+            {
+              "time": "10:40"
+            },
+            {
+              "time": "11:10"
+            },
+            {
+              "time": "11:40"
+            },
+            {
+              "time": "12:10"
+            },
+            {
+              "time": "12:40"
+            },
+            {
+              "time": "13:10"
+            },
+            {
+              "time": "13:40"
+            },
+            {
+              "time": "14:10"
+            },
+            {
+              "time": "14:40"
+            },
+            {
+              "time": "15:10"
+            },
+            {
+              "time": "15:40"
+            },
+            {
+              "time": "16:10"
+            },
+            {
+              "time": "16:30"
+            },
+            {
+              "time": "16:50"
+            },
+            {
+              "time": "17:10"
+            },
+            {
+              "time": "17:30"
+            },
+            {
+              "time": "17:50"
+            },
+            {
+              "time": "18:10"
+            },
+            {
+              "time": "18:30"
+            },
+            {
+              "time": "18:50"
+            },
+            {
+              "time": "19:10"
+            },
+            {
+              "time": "19:40"
+            },
+            {
+              "time": "20:10"
+            },
+            {
+              "time": "20:40"
+            },
+            {
+              "time": "21:10"
+            },
+            {
+              "time": "21:40"
+            }
+          ],
+          "night": []
+        }
+      ]
+    },
+    {
+      "id": "kabatas-uskudar",
+      "operator": "dentur",
+      "terminal": "kabatas",
+      "nameZh": "Kabataş - Üsküdar",
+      "nameEn": "Kabataş – Üsküdar",
+      "journeyMinutes": 15,
+      "effectiveDate": null,
+      "directions": [
+        {
+          "header": "Kabataş → Üsküdar",
+          "from": "Kabataş",
+          "to": "Üsküdar",
+          "day": [
+            {
+              "time": "07:15"
+            },
+            {
+              "time": "07:45"
+            },
+            {
+              "time": "08:15"
+            },
+            {
+              "time": "08:45"
+            },
+            {
+              "time": "09:15"
+            },
+            {
+              "time": "09:45"
+            },
+            {
+              "time": "10:15"
+            },
+            {
+              "time": "10:45"
+            },
+            {
+              "time": "11:15"
+            },
+            {
+              "time": "11:45"
+            },
+            {
+              "time": "12:15"
+            },
+            {
+              "time": "12:45"
+            },
+            {
+              "time": "13:15"
+            },
+            {
+              "time": "13:45"
+            },
+            {
+              "time": "14:15"
+            },
+            {
+              "time": "14:45"
+            },
+            {
+              "time": "15:15"
+            },
+            {
+              "time": "15:45"
+            },
+            {
+              "time": "16:15"
+            },
+            {
+              "time": "16:45"
+            },
+            {
+              "time": "17:15"
+            },
+            {
+              "time": "17:45"
+            },
+            {
+              "time": "18:15"
+            },
+            {
+              "time": "18:45"
+            },
+            {
+              "time": "19:15"
+            },
+            {
+              "time": "19:45"
+            },
+            {
+              "time": "20:15"
+            },
+            {
+              "time": "20:45"
+            },
+            {
+              "time": "21:15"
+            }
+          ],
+          "night": []
+        },
+        {
+          "header": "Üsküdar → Kabataş",
+          "from": "Üsküdar",
+          "to": "Kabataş",
+          "day": [
+            {
+              "time": "07:30"
+            },
+            {
+              "time": "08:00"
+            },
+            {
+              "time": "08:30"
+            },
+            {
+              "time": "09:00"
+            },
+            {
+              "time": "09:30"
+            },
+            {
+              "time": "10:00"
+            },
+            {
+              "time": "10:30"
+            },
+            {
+              "time": "11:00"
+            },
+            {
+              "time": "11:30"
+            },
+            {
+              "time": "12:00"
+            },
+            {
+              "time": "12:30"
+            },
+            {
+              "time": "13:00"
+            },
+            {
+              "time": "13:30"
+            },
+            {
+              "time": "14:00"
+            },
+            {
+              "time": "14:30"
+            },
+            {
+              "time": "15:00"
+            },
+            {
+              "time": "15:30"
+            },
+            {
+              "time": "16:00"
+            },
+            {
+              "time": "16:30"
+            },
+            {
+              "time": "17:00"
+            },
+            {
+              "time": "17:30"
+            },
+            {
+              "time": "18:00"
+            },
+            {
+              "time": "18:30"
+            },
+            {
+              "time": "19:00"
+            },
+            {
+              "time": "19:30"
+            },
+            {
+              "time": "20:00"
+            },
+            {
+              "time": "20:30"
+            },
+            {
+              "time": "21:00"
+            },
+            {
+              "time": "21:30"
+            }
+          ],
+          "night": []
+        }
+      ]
+    },
+    {
+      "id": "asiyan-uskudar",
+      "operator": "sehirhatlari",
+      "terminal": "uskudar",
+      "nameZh": "Aşiyan - Üsküdar",
+      "nameEn": "Aşiyan - Üsküdar",
+      "journeyMinutes": 30,
+      "effectiveDate": "2026-05-24",
+      "sourceUrl": "https://sehirhatlari.istanbul/tr/seferler/ic-hatlar/istanbul-ici-hatlar/uskudar-asiyan-2015",
+      "notes": [
+        "Şehir Hatları Üsküdar-Aşiyan hattı. Her gün sefer yapar.",
+        "Aşiyan iskelesi Boğaziçi Köprüsü altında, Beşiktaş kuzeyindedir."
+      ],
+      "directions": [
+        {
+          "header": "Üsküdar → Aşiyan",
+          "from": "Üsküdar",
+          "to": "Aşiyan",
+          "journeyMinutes": 30,
+          "day": [
+            {
+              "time": "06:50",
+              "serviceDays": [
+                "weekday",
+                "sat"
+              ]
+            },
+            {
+              "time": "07:20",
+              "serviceDays": [
+                "weekday",
+                "sat"
+              ]
+            },
+            {
+              "time": "08:20",
+              "serviceDays": [
+                "weekday",
+                "sat"
+              ]
+            },
+            {
+              "time": "09:15",
+              "serviceDays": [
+                "weekday",
+                "sat"
+              ]
+            },
+            {
+              "time": "11:15",
+              "serviceDays": [
+                "weekday",
+                "sat"
+              ]
+            },
+            {
+              "time": "13:15",
+              "serviceDays": [
+                "weekday",
+                "sat"
+              ]
+            },
+            {
+              "time": "15:15",
+              "serviceDays": [
+                "weekday",
+                "sat"
+              ]
+            },
+            {
+              "time": "16:15",
+              "serviceDays": [
+                "weekday",
+                "sat"
+              ]
+            },
+            {
+              "time": "16:50",
+              "serviceDays": [
+                "weekday",
+                "sat"
+              ]
+            },
+            {
+              "time": "17:20",
+              "serviceDays": [
+                "weekday",
+                "sat"
+              ]
+            },
+            {
+              "time": "17:50",
+              "serviceDays": [
+                "weekday",
+                "sat"
+              ]
+            },
+            {
+              "time": "18:25",
+              "serviceDays": [
+                "weekday",
+                "sat"
+              ]
+            },
+            {
+              "time": "18:55",
+              "serviceDays": [
+                "weekday",
+                "sat"
+              ]
+            },
+            {
+              "time": "19:25",
+              "serviceDays": [
+                "weekday",
+                "sat"
+              ]
+            },
+            {
+              "time": "20:25",
+              "serviceDays": [
+                "weekday",
+                "sat"
+              ]
+            },
+            {
+              "time": "09:15",
+              "serviceDays": [
+                "sun"
+              ]
+            },
+            {
+              "time": "11:15",
+              "serviceDays": [
+                "sun"
+              ]
+            },
+            {
+              "time": "13:15",
+              "serviceDays": [
+                "sun"
+              ]
+            },
+            {
+              "time": "14:15",
+              "serviceDays": [
+                "sun"
+              ]
+            },
+            {
+              "time": "15:15",
+              "serviceDays": [
+                "sun"
+              ]
+            },
+            {
+              "time": "15:45",
+              "serviceDays": [
+                "sun"
+              ]
+            },
+            {
+              "time": "16:15",
+              "serviceDays": [
+                "sun"
+              ]
+            },
+            {
+              "time": "16:50",
+              "serviceDays": [
+                "sun"
+              ]
+            },
+            {
+              "time": "17:20",
+              "serviceDays": [
+                "sun"
+              ]
+            },
+            {
+              "time": "17:50",
+              "serviceDays": [
+                "sun"
+              ]
+            },
+            {
+              "time": "18:25",
+              "serviceDays": [
+                "sun"
+              ]
+            },
+            {
+              "time": "18:55",
+              "serviceDays": [
+                "sun"
+              ]
+            },
+            {
+              "time": "19:25",
+              "serviceDays": [
+                "sun"
+              ]
+            },
+            {
+              "time": "19:55",
+              "serviceDays": [
+                "sun"
+              ]
+            },
+            {
+              "time": "20:25",
+              "serviceDays": [
+                "sun"
+              ]
+            }
+          ],
+          "night": []
+        },
+        {
+          "header": "Aşiyan → Üsküdar",
+          "from": "Aşiyan",
+          "to": "Üsküdar",
+          "journeyMinutes": 30,
+          "day": [
+            {
+              "time": "07:20",
+              "serviceDays": [
+                "weekday",
+                "sat"
+              ]
+            },
+            {
+              "time": "07:50",
+              "serviceDays": [
+                "weekday",
+                "sat"
+              ]
+            },
+            {
+              "time": "08:50",
+              "serviceDays": [
+                "weekday",
+                "sat"
+              ]
+            },
+            {
+              "time": "09:45",
+              "serviceDays": [
+                "weekday",
+                "sat"
+              ]
+            },
+            {
+              "time": "11:45",
+              "serviceDays": [
+                "weekday",
+                "sat"
+              ]
+            },
+            {
+              "time": "13:45",
+              "serviceDays": [
+                "weekday",
+                "sat"
+              ]
+            },
+            {
+              "time": "15:45",
+              "serviceDays": [
+                "weekday",
+                "sat"
+              ]
+            },
+            {
+              "time": "16:50",
+              "serviceDays": [
+                "weekday",
+                "sat"
+              ]
+            },
+            {
+              "time": "17:20",
+              "serviceDays": [
+                "weekday",
+                "sat"
+              ]
+            },
+            {
+              "time": "17:50",
+              "serviceDays": [
+                "weekday",
+                "sat"
+              ]
+            },
+            {
+              "time": "18:25",
+              "serviceDays": [
+                "weekday",
+                "sat"
+              ]
+            },
+            {
+              "time": "18:55",
+              "serviceDays": [
+                "weekday",
+                "sat"
+              ]
+            },
+            {
+              "time": "19:25",
+              "serviceDays": [
+                "weekday",
+                "sat"
+              ]
+            },
+            {
+              "time": "19:55",
+              "serviceDays": [
+                "weekday",
+                "sat"
+              ]
+            },
+            {
+              "time": "21:00",
+              "serviceDays": [
+                "weekday",
+                "sat"
+              ]
+            },
+            {
+              "time": "09:45",
+              "serviceDays": [
+                "sun"
+              ]
+            },
+            {
+              "time": "11:45",
+              "serviceDays": [
+                "sun"
+              ]
+            },
+            {
+              "time": "13:45",
+              "serviceDays": [
+                "sun"
+              ]
+            },
+            {
+              "time": "14:45",
+              "serviceDays": [
+                "sun"
+              ]
+            },
+            {
+              "time": "15:45",
+              "serviceDays": [
+                "sun"
+              ]
+            },
+            {
+              "time": "16:15",
+              "serviceDays": [
+                "sun"
+              ]
+            },
+            {
+              "time": "16:50",
+              "serviceDays": [
+                "sun"
+              ]
+            },
+            {
+              "time": "17:20",
+              "serviceDays": [
+                "sun"
+              ]
+            },
+            {
+              "time": "17:50",
+              "serviceDays": [
+                "sun"
+              ]
+            },
+            {
+              "time": "18:25",
+              "serviceDays": [
+                "sun"
+              ]
+            },
+            {
+              "time": "18:55",
+              "serviceDays": [
+                "sun"
+              ]
+            },
+            {
+              "time": "19:25",
+              "serviceDays": [
+                "sun"
+              ]
+            },
+            {
+              "time": "19:55",
+              "serviceDays": [
+                "sun"
+              ]
+            },
+            {
+              "time": "20:25",
+              "serviceDays": [
+                "sun"
+              ]
+            },
+            {
+              "time": "21:00",
+              "serviceDays": [
+                "sun"
+              ]
+            }
+          ],
+          "night": []
+        }
+      ]
+    },
+    {
+      "id": "karakoy-kadikoy",
+      "operator": "turyol",
+      "terminal": "karakoy",
+      "nameZh": "Karaköy - Kadıköy",
+      "nameEn": "Karaköy - Kadıköy",
+      "journeyMinutes": 20,
+      "effectiveDate": "2026-05-20",
+      "sourceUrl": "https://turyol.com/Home/Tarifeler",
+      "notes": [
+        "IBB GTFS route_id 802/7559 (Turyol, agency_id=48) verilerinden üretildi."
+      ],
+      "directions": [
+        {
+          "header": "Karaköy → Kadıköy",
+          "from": "Karaköy",
+          "to": "Kadıköy",
+          "journeyMinutes": 20,
+          "day": [
+            {
+              "time": "06:10"
+            },
+            {
+              "time": "06:20"
+            },
+            {
+              "time": "06:30"
+            },
+            {
+              "time": "06:45"
+            },
+            {
+              "time": "06:50"
+            },
+            {
+              "time": "07:00"
+            },
+            {
+              "time": "07:05"
+            },
+            {
+              "time": "07:10"
+            },
+            {
+              "time": "07:20"
+            },
+            {
+              "time": "07:25"
+            },
+            {
+              "time": "07:30"
+            },
+            {
+              "time": "07:35"
+            },
+            {
+              "time": "07:40"
+            },
+            {
+              "time": "07:45"
+            },
+            {
+              "time": "07:50"
+            },
+            {
+              "time": "07:55"
+            },
+            {
+              "time": "08:00"
+            },
+            {
+              "time": "08:05"
+            },
+            {
+              "time": "08:10"
+            },
+            {
+              "time": "08:15"
+            },
+            {
+              "time": "08:20"
+            },
+            {
+              "time": "08:25"
+            },
+            {
+              "time": "08:30"
+            },
+            {
+              "time": "08:35"
+            },
+            {
+              "time": "08:40"
+            },
+            {
+              "time": "08:45"
+            },
+            {
+              "time": "08:50"
+            },
+            {
+              "time": "08:55"
+            },
+            {
+              "time": "09:00"
+            },
+            {
+              "time": "09:05"
+            },
+            {
+              "time": "09:10"
+            },
+            {
+              "time": "09:15"
+            },
+            {
+              "time": "09:20"
+            },
+            {
+              "time": "09:25"
+            },
+            {
+              "time": "09:30"
+            },
+            {
+              "time": "09:35"
+            },
+            {
+              "time": "09:40"
+            },
+            {
+              "time": "09:45"
+            },
+            {
+              "time": "09:50"
+            },
+            {
+              "time": "09:55"
+            },
+            {
+              "time": "10:00"
+            },
+            {
+              "time": "10:05"
+            },
+            {
+              "time": "10:10"
+            },
+            {
+              "time": "10:15"
+            },
+            {
+              "time": "10:20"
+            },
+            {
+              "time": "10:25"
+            },
+            {
+              "time": "10:30"
+            },
+            {
+              "time": "10:35"
+            },
+            {
+              "time": "10:40"
+            },
+            {
+              "time": "10:45"
+            },
+            {
+              "time": "10:50"
+            },
+            {
+              "time": "10:55"
+            },
+            {
+              "time": "11:00"
+            },
+            {
+              "time": "11:10"
+            },
+            {
+              "time": "11:20"
+            },
+            {
+              "time": "11:30"
+            },
+            {
+              "time": "11:40"
+            },
+            {
+              "time": "11:50"
+            },
+            {
+              "time": "12:00"
+            },
+            {
+              "time": "12:15"
+            },
+            {
+              "time": "12:25"
+            },
+            {
+              "time": "12:35"
+            },
+            {
+              "time": "12:45"
+            },
+            {
+              "time": "12:55"
+            },
+            {
+              "time": "13:05"
+            },
+            {
+              "time": "13:15"
+            },
+            {
+              "time": "13:25"
+            },
+            {
+              "time": "13:35"
+            },
+            {
+              "time": "13:45"
+            },
+            {
+              "time": "13:55"
+            },
+            {
+              "time": "14:05"
+            },
+            {
+              "time": "14:15"
+            },
+            {
+              "time": "14:25"
+            },
+            {
+              "time": "14:35"
+            },
+            {
+              "time": "14:45"
+            },
+            {
+              "time": "14:55"
+            },
+            {
+              "time": "15:05"
+            },
+            {
+              "time": "15:15"
+            },
+            {
+              "time": "15:25"
+            },
+            {
+              "time": "15:35"
+            },
+            {
+              "time": "15:45"
+            },
+            {
+              "time": "15:55"
+            },
+            {
+              "time": "16:05"
+            },
+            {
+              "time": "16:15"
+            },
+            {
+              "time": "16:25"
+            },
+            {
+              "time": "16:35"
+            },
+            {
+              "time": "16:45"
+            },
+            {
+              "time": "16:55"
+            },
+            {
+              "time": "17:00"
+            },
+            {
+              "time": "17:15"
+            },
+            {
+              "time": "17:30"
+            },
+            {
+              "time": "17:45"
+            },
+            {
+              "time": "18:00"
+            },
+            {
+              "time": "18:15"
+            },
+            {
+              "time": "18:30"
+            },
+            {
+              "time": "18:45"
+            },
+            {
+              "time": "19:00"
+            },
+            {
+              "time": "19:20"
+            },
+            {
+              "time": "19:40"
+            },
+            {
+              "time": "20:00"
+            },
+            {
+              "time": "20:30"
+            },
+            {
+              "time": "21:00"
+            },
+            {
+              "time": "21:30"
+            },
+            {
+              "time": "22:00"
+            },
+            {
+              "time": "22:30"
+            },
+            {
+              "time": "23:00"
+            },
+            {
+              "time": "23:30"
+            }
+          ],
+          "night": []
+        },
+        {
+          "header": "Kadıköy → Karaköy",
+          "from": "Kadıköy",
+          "to": "Karaköy",
+          "journeyMinutes": 20,
+          "day": [
+            {
+              "time": "07:00"
+            },
+            {
+              "time": "07:15"
+            },
+            {
+              "time": "07:20"
+            },
+            {
+              "time": "07:30"
+            },
+            {
+              "time": "07:35"
+            },
+            {
+              "time": "07:50"
+            },
+            {
+              "time": "08:05"
+            },
+            {
+              "time": "08:10"
+            },
+            {
+              "time": "08:20"
+            },
+            {
+              "time": "08:30"
+            },
+            {
+              "time": "08:35"
+            },
+            {
+              "time": "08:50"
+            },
+            {
+              "time": "09:05"
+            },
+            {
+              "time": "09:10"
+            },
+            {
+              "time": "09:20"
+            },
+            {
+              "time": "09:30"
+            },
+            {
+              "time": "09:35"
+            },
+            {
+              "time": "09:45"
+            },
+            {
+              "time": "09:50"
+            },
+            {
+              "time": "10:05"
+            },
+            {
+              "time": "10:10"
+            },
+            {
+              "time": "10:25"
+            },
+            {
+              "time": "10:30"
+            },
+            {
+              "time": "10:45"
+            },
+            {
+              "time": "10:50"
+            },
+            {
+              "time": "11:05"
+            },
+            {
+              "time": "11:10"
+            },
+            {
+              "time": "11:25"
+            },
+            {
+              "time": "11:30"
+            },
+            {
+              "time": "11:45"
+            },
+            {
+              "time": "11:50"
+            },
+            {
+              "time": "12:05"
+            },
+            {
+              "time": "12:15"
+            },
+            {
+              "time": "12:25"
+            },
+            {
+              "time": "12:35"
+            },
+            {
+              "time": "12:45"
+            },
+            {
+              "time": "12:55"
+            },
+            {
+              "time": "13:05"
+            },
+            {
+              "time": "13:15"
+            },
+            {
+              "time": "13:25"
+            },
+            {
+              "time": "13:35"
+            },
+            {
+              "time": "13:45"
+            },
+            {
+              "time": "13:55"
+            },
+            {
+              "time": "14:05"
+            },
+            {
+              "time": "14:15"
+            },
+            {
+              "time": "14:25"
+            },
+            {
+              "time": "14:35"
+            },
+            {
+              "time": "14:45"
+            },
+            {
+              "time": "14:55"
+            },
+            {
+              "time": "15:05"
+            },
+            {
+              "time": "15:15"
+            },
+            {
+              "time": "15:25"
+            },
+            {
+              "time": "15:35"
+            },
+            {
+              "time": "15:45"
+            },
+            {
+              "time": "15:55"
+            },
+            {
+              "time": "16:05"
+            },
+            {
+              "time": "16:15"
+            },
+            {
+              "time": "16:25"
+            },
+            {
+              "time": "16:35"
+            },
+            {
+              "time": "16:45"
+            },
+            {
+              "time": "16:55"
+            },
+            {
+              "time": "17:05"
+            },
+            {
+              "time": "17:15"
+            },
+            {
+              "time": "17:25"
+            },
+            {
+              "time": "17:30"
+            },
+            {
+              "time": "17:45"
+            },
+            {
+              "time": "18:00"
+            },
+            {
+              "time": "18:05"
+            },
+            {
+              "time": "18:15"
+            },
+            {
+              "time": "18:30"
+            },
+            {
+              "time": "18:35"
+            },
+            {
+              "time": "19:00"
+            },
+            {
+              "time": "19:30"
+            },
+            {
+              "time": "20:00"
+            }
+          ],
+          "night": []
+        }
+      ]
+    },
+    {
+      "id": "karakoy-uskudar",
+      "operator": "turyol",
+      "terminal": "karakoy",
+      "nameZh": "Karaköy - Üsküdar",
+      "nameEn": "Karaköy - Üsküdar",
+      "journeyMinutes": 15,
+      "effectiveDate": "2026-05-20",
+      "sourceUrl": "https://turyol.com/Home/Tarifeler",
+      "notes": [
+        "IBB GTFS route_id 7561/7562 (Turyol, agency_id=48) verilerinden üretildi."
+      ],
+      "directions": [
+        {
+          "header": "Karaköy → Üsküdar",
+          "from": "Karaköy",
+          "to": "Üsküdar",
+          "journeyMinutes": 15,
+          "day": [
+            {
+              "time": "07:05"
+            },
+            {
+              "time": "07:20"
+            },
+            {
+              "time": "07:35"
+            },
+            {
+              "time": "07:50"
+            },
+            {
+              "time": "08:05"
+            },
+            {
+              "time": "08:20"
+            },
+            {
+              "time": "08:35"
+            },
+            {
+              "time": "08:50"
+            },
+            {
+              "time": "09:05"
+            },
+            {
+              "time": "09:20"
+            },
+            {
+              "time": "09:35"
+            },
+            {
+              "time": "09:50"
+            },
+            {
+              "time": "10:00"
+            },
+            {
+              "time": "10:10"
+            },
+            {
+              "time": "10:20"
+            },
+            {
+              "time": "10:30"
+            },
+            {
+              "time": "10:40"
+            },
+            {
+              "time": "10:50"
+            },
+            {
+              "time": "11:00"
+            },
+            {
+              "time": "11:10"
+            },
+            {
+              "time": "11:20"
+            },
+            {
+              "time": "11:30"
+            },
+            {
+              "time": "11:40"
+            },
+            {
+              "time": "11:50"
+            },
+            {
+              "time": "12:00"
+            },
+            {
+              "time": "12:10"
+            },
+            {
+              "time": "12:20"
+            },
+            {
+              "time": "12:30"
+            },
+            {
+              "time": "12:40"
+            },
+            {
+              "time": "12:50"
+            },
+            {
+              "time": "13:00"
+            },
+            {
+              "time": "13:10"
+            },
+            {
+              "time": "13:20"
+            },
+            {
+              "time": "13:30"
+            },
+            {
+              "time": "13:40"
+            },
+            {
+              "time": "13:50"
+            },
+            {
+              "time": "14:00"
+            },
+            {
+              "time": "14:10"
+            },
+            {
+              "time": "14:20"
+            },
+            {
+              "time": "14:30"
+            },
+            {
+              "time": "14:50"
+            },
+            {
+              "time": "15:05"
+            },
+            {
+              "time": "15:20"
+            },
+            {
+              "time": "15:35"
+            },
+            {
+              "time": "15:50"
+            },
+            {
+              "time": "16:05"
+            },
+            {
+              "time": "16:20"
+            },
+            {
+              "time": "16:35"
+            },
+            {
+              "time": "16:50"
+            },
+            {
+              "time": "17:05"
+            },
+            {
+              "time": "17:20"
+            },
+            {
+              "time": "17:35"
+            },
+            {
+              "time": "17:50"
+            },
+            {
+              "time": "18:05"
+            },
+            {
+              "time": "18:20"
+            },
+            {
+              "time": "18:35"
+            },
+            {
+              "time": "18:50"
+            },
+            {
+              "time": "19:05"
+            },
+            {
+              "time": "19:25"
+            },
+            {
+              "time": "19:45"
+            },
+            {
+              "time": "20:05"
+            },
+            {
+              "time": "20:25"
+            },
+            {
+              "time": "20:45"
+            },
+            {
+              "time": "21:05"
+            },
+            {
+              "time": "21:25"
+            }
+          ],
+          "night": []
+        },
+        {
+          "header": "Üsküdar → Karaköy",
+          "from": "Üsküdar",
+          "to": "Karaköy",
+          "journeyMinutes": 15,
+          "day": [
+            {
+              "time": "07:20"
+            },
+            {
+              "time": "07:40"
+            },
+            {
+              "time": "08:00"
+            },
+            {
+              "time": "08:20"
+            },
+            {
+              "time": "08:40"
+            },
+            {
+              "time": "09:00"
+            },
+            {
+              "time": "09:20"
+            },
+            {
+              "time": "09:40"
+            },
+            {
+              "time": "10:00"
+            },
+            {
+              "time": "10:20"
+            },
+            {
+              "time": "10:40"
+            },
+            {
+              "time": "11:00"
+            },
+            {
+              "time": "11:20"
+            },
+            {
+              "time": "11:40"
+            },
+            {
+              "time": "12:00"
+            },
+            {
+              "time": "12:20"
+            },
+            {
+              "time": "12:40"
+            },
+            {
+              "time": "13:00"
+            },
+            {
+              "time": "13:20"
+            },
+            {
+              "time": "13:40"
+            },
+            {
+              "time": "14:00"
+            },
+            {
+              "time": "14:20"
+            },
+            {
+              "time": "14:40"
+            },
+            {
+              "time": "15:00"
+            },
+            {
+              "time": "15:20"
+            },
+            {
+              "time": "15:40"
+            },
+            {
+              "time": "16:00"
+            },
+            {
+              "time": "16:20"
+            },
+            {
+              "time": "16:40"
+            },
+            {
+              "time": "17:00"
+            },
+            {
+              "time": "17:20"
+            },
+            {
+              "time": "17:40"
+            },
+            {
+              "time": "18:00"
+            },
+            {
+              "time": "18:20"
+            },
+            {
+              "time": "18:40"
+            },
+            {
+              "time": "19:00"
+            },
+            {
+              "time": "19:20"
+            },
+            {
+              "time": "19:40"
+            },
+            {
+              "time": "20:00"
+            },
+            {
+              "time": "20:30"
+            },
+            {
+              "time": "21:00"
+            }
+          ],
+          "night": []
+        }
+      ]
+    },
+    {
+      "id": "kabatas-kadikoy",
+      "operator": "dentur",
+      "terminal": "kabatas",
+      "nameZh": "Kabataş - Kadıköy",
+      "nameEn": "Kabataş - Kadıköy",
+      "journeyMinutes": 25,
+      "effectiveDate": "2026-05-20",
+      "sourceUrl": "https://www.denturavrasya.com/",
+      "notes": [
+        "IBB GTFS route_id 26731 (Dentur Avrasya, agency_id=33) verilerinden üretildi. Her iki yön GTFS'de mevcut, 07:15–19:45 her 30 dk."
+      ],
+      "directions": [
+        {
+          "header": "Kabataş → Kadıköy",
+          "from": "Kabataş",
+          "to": "Kadıköy",
+          "journeyMinutes": 25,
+          "day": [
+            {
+              "time": "07:15"
+            },
+            {
+              "time": "07:45"
+            },
+            {
+              "time": "08:15"
+            },
+            {
+              "time": "08:45"
+            },
+            {
+              "time": "09:15"
+            },
+            {
+              "time": "09:45"
+            },
+            {
+              "time": "10:15"
+            },
+            {
+              "time": "10:45"
+            },
+            {
+              "time": "11:15"
+            },
+            {
+              "time": "11:45"
+            },
+            {
+              "time": "12:15"
+            },
+            {
+              "time": "12:45"
+            },
+            {
+              "time": "13:15"
+            },
+            {
+              "time": "13:45"
+            },
+            {
+              "time": "14:15"
+            },
+            {
+              "time": "14:45"
+            },
+            {
+              "time": "15:15"
+            },
+            {
+              "time": "15:45"
+            },
+            {
+              "time": "16:15"
+            },
+            {
+              "time": "16:45"
+            },
+            {
+              "time": "17:15"
+            },
+            {
+              "time": "17:45"
+            },
+            {
+              "time": "18:15"
+            },
+            {
+              "time": "18:45"
+            },
+            {
+              "time": "19:15"
+            },
+            {
+              "time": "19:45"
+            }
+          ],
+          "night": []
+        },
+        {
+          "header": "Kadıköy → Kabataş",
+          "from": "Kadıköy",
+          "to": "Kabataş",
+          "journeyMinutes": 25,
+          "day": [
+            {
+              "time": "07:15"
+            },
+            {
+              "time": "07:45"
+            },
+            {
+              "time": "08:15"
+            },
+            {
+              "time": "08:45"
+            },
+            {
+              "time": "09:15"
+            },
+            {
+              "time": "09:45"
+            },
+            {
+              "time": "10:15"
+            },
+            {
+              "time": "10:45"
+            },
+            {
+              "time": "11:15"
+            },
+            {
+              "time": "11:45"
+            },
+            {
+              "time": "12:15"
+            },
+            {
+              "time": "12:45"
+            },
+            {
+              "time": "13:15"
+            },
+            {
+              "time": "13:45"
+            },
+            {
+              "time": "14:15"
+            },
+            {
+              "time": "14:45"
+            },
+            {
+              "time": "15:15"
+            },
+            {
+              "time": "15:45"
+            },
+            {
+              "time": "16:15"
+            },
+            {
+              "time": "16:45"
+            },
+            {
+              "time": "17:15"
+            },
+            {
+              "time": "17:45"
+            },
+            {
+              "time": "18:15"
+            },
+            {
+              "time": "18:45"
+            },
+            {
+              "time": "19:15"
+            },
+            {
+              "time": "19:45"
+            }
+          ],
+          "night": []
+        }
+      ]
+    }
+  ],
+  "sources": {
+    "eminonu-kadikoy": "https://sehirhatlari.istanbul/tr/seferler/ic-hatlar/istanbul-ici-hatlar/kadikoy-karakoy-eminonu-163",
+    "eminonu-uskudar": "https://sehirhatlari.istanbul/tr/seferler/ic-hatlar/istanbul-ici-hatlar/uskudar-karakoy-eminonu-164",
+    "uskudar-eminonu": "https://sehirhatlari.istanbul/tr/seferler/ic-hatlar/istanbul-ici-hatlar/uskudar-karakoy-eminonu-164",
+    "asiyan-uskudar": "https://sehirhatlari.istanbul/tr/seferler/ic-hatlar/istanbul-ici-hatlar/uskudar-asiyan-2015",
+    "karakoy-kadikoy": "https://turyol.com/Home/Tarifeler",
+    "karakoy-uskudar": "https://turyol.com/Home/Tarifeler",
+    "kabatas-kadikoy": "https://www.denturavrasya.com/"
+  }
+}
